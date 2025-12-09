@@ -1,0 +1,6 @@
+Trabalho da 2ª Avaliação (Noite, 2º período - Turma B) — Entrega: 09/12/2025
+
+Nome - Matrícula - Função no grupo
+Gilvan Marques - 01837066 - Estrutura HTML, visual em CSS, lógica principal do quiz em JavaScript e desenvolvedor do projeto
+Bruno Pereira - 11035946 - Banco de perguntas, ajustes visuais em CSS, apoio na lógica JS e autoria do README.md
+Juan Pablo - 01786044 - Revisão visual em CSS, comentários e documentação, detalhes finais, testes funcionais e checklist de regras do trabalho

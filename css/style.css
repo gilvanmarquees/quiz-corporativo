@@ -1,0 +1,194 @@
+* {
+   box-sizing: border-box;
+   font-family: ui-sans-serif, Arial; /* seta fontes padrão em ordem */
+}
+
+html,
+
+body {
+   min-height: 100%; /* garante que o body ocupe toda a altura da tela */
+   margin: 0; /* remove margens padrão */
+   background: #000000a8 0%; /* cor de fundo com transparência */
+   color: #e6eef6; /* cor do texto */
+}
+
+#title {
+   margin-bottom: 10px; /* espaço abaixo do título */
+}
+
+.content {
+   min-height: 100vh; /* garante que o container ocupe toda a altura da tela */
+   display: flex; /* usa flexbox para centralizar o conteúdo */
+   align-items: center; /* alinha verticalmente ao centro */
+   justify-content: center; /* alinha horizontalmente ao centro */
+   padding: 24px; /* espaçamento interno */
+}
+
+.card {
+   width: 100%; /* garante que o card ocupe toda a largura disponível */
+   max-width: 1000px; /* largura máxima do card */
+   background: rgba(0, 0, 0, 0.8); /* fundo semi-transparente */
+   border-radius: 14px; /* cantos arredondados */
+   padding: 20px; /* espaçamento interno */
+   box-shadow: 0 10px 30px rgba(2, 6, 23, 0.6); /* sombra ao redor do card */
+   border: 1px solid rgba(255, 255, 255, 0.03); /* borda */
+}
+
+header {
+   display: flex; /* usa flexbox para centralizar o conteúdo */
+   align-items: center; /* alinha verticalmente ao centro */
+   justify-content: space-between; /* espaça os itens igualmente */
+   margin-bottom: 14px; /* espaço abaixo do header */
+}
+
+h1 {
+   font-size: 20px; /* tamanho da fonte do h1 */
+   margin: 0; /* remove margens padrão */
+}
+
+.meta {
+   color: #94a3b8; /* cor do texto meta */
+   font-size: 13px; /* tamanho da fonte meta */
+}
+
+.barra-progresso {
+   height: 10px; /* altura da barra de progresso */
+   background: rgba(255, 255, 255, 0.04); /* cor de fundo da barra de progresso */
+   border-radius: 6px; /* cantos arredondados */
+   overflow: hidden; /* esconde a barrinha quando ultrapassa os limites do container */
+}
+
+.barra-progresso > i {
+   display: block; /* transforma o elemento em bloco */
+   height: 100%; /* altura total do container */
+   background: linear-gradient(90deg, #06b6d4, #60a5fa); /* cor da barrinha de progresso */
+   width: 0%; /* largura inicial da barrinha de progresso */
+   transition: width 0.4s ease; /* animação suave ao atualizar a largura */
+}
+
+.info-progresso {
+   display: flex; /* usa flexbox para alinhar os itens */
+   justify-content: space-between; /* espaça os itens igualmente */
+   margin-top: 6px; /* espaço acima do container */
+}
+
+.pergunta {
+   margin-top: 18px; /* espaço acima da pergunta */
+   font-size: 18px; /* tamanho da fonte da pergunta */
+}
+
+.opcoes {
+   display: grid; /* usa layout grid para as opções */
+   grid-template-columns: 1fr 1fr; /* duas colunas de largura igual */
+   gap: 10px; /* espaçamento entre as colunas das opções */
+   margin-top: 14px; /* espaço acima do container de opções */
+}
+
+.opcoes .opcao:last-child { /* last-child seleciona a última opção */
+   grid-column: span 2; /* faz a última opção ocupar as duas colunas */
+}
+
+.opcao {
+   background: rgba(0, 0, 0, 0.4); /* fundo semi-transparente */
+   padding: 12px; /* espaçamento interno */
+   border-radius: 10px; /* cantos arredondados */
+   border: 1px solid rgba(96, 165, 250, 0.16); /* borda azul clara */
+   cursor: pointer; /* cursor de ponteiro ao passar o mouse */
+   transition: transform 0.17s ease, box-shadow 0.17s ease; /* animação suave ao clicar e passar o mouse */
+}
+
+.opcao:enabled:hover { /* efeito ao passar o mouse nas opções habilitadas */
+   box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6); /* adiciona sombra */
+   transform: translateY(-2px); /* levanta a opção */
+}
+
+.opcao.escolhida { /* estilo da opção escolhida */
+   background: linear-gradient(90deg,rgba(59, 130, 246, 0.10),rgba(6, 182, 212, 0.06)); /* fundo em gradiente azul para o lado direto */
+   border-color: rgba(59, 130, 246, 0.35); /* adiciona borda azul */
+}
+
+.opcao span {
+   color: #e6eef6; /* define a cor do texto das opções para branco */
+}
+
+.controls { /* container dos botões de controle (reiniciar e próxima)*/
+   display: flex; /* usa flexbox para alinhar os itens */
+   align-items: center; /* alinha verticalmente ao centro */
+   justify-content: space-between; /* espaça os itens igualmente */
+   margin-top: 18px; /* espaço acima do container */
+}
+
+button {
+   background: #06b6d4; /* cor de fundo do botão */
+   color: #042029; /* cor do texto do botão */
+   border: 1px solid rgba(255, 255, 255, 0.03); /* borda do botão */
+   padding: 10px 14px; /* espaçamento interno do botão */
+   border-radius: 10px; /* cantos arredondados do botão */
+   font-weight: 600; /* nivel de tonalidade negrito da fonte */
+   cursor: pointer; /* define o cursor ao passar o mouse no botão (estilo link) */
+}
+
+button:disabled {
+   background: transparent; /* torna o fundo transparente */
+   color: #94a3b8; /* cor do texto do botão desabilitado */
+   border: 1px solid rgba(255, 255, 255, 0.03); /* borda do botão desabilitado */
+}
+
+button:disabled:hover { /* ao passar o mouse no botão desabilitado */
+   cursor: not-allowed; /* altera o cursor para bloqueado */
+}
+
+.small {
+   font-size: 13px; /* tamanho da fonte small */
+   color: #94a3b8; /* cor da fonte small */
+}
+
+footer { /* estilo do rodapé da página */
+   margin-top: 12px; /* espaço acima do container */
+   color: #94a3b8; /* cor da fonte do footer */
+   font-size: 13px; /* tamanho da fonte do footer */ 
+   text-align: center; /* centraliza o texto horizontalmente */
+}
+
+.resultado {
+   display: none; /* esconde o container de resultado inicialmente */
+   padding: 16px; /* espaçamento interno */
+   border-radius: 10px; /* cantos arredondados */
+   margin-top: 14px; /* espaço acima do container */
+}
+
+.pontuacao {
+   font-size: 18px; /* tamanho da fonte da pontuação */
+   font-weight: 700; /* tom de negrito na pontuação */
+}
+#background {
+   position: fixed; /* fixa o background na tela */
+   top: 0; /* posiciona no topo */
+   left: 0; /* posiciona na esquerda */
+   width: 100%; /* define largura */
+   height: 100%; /* define altura */
+   pointer-events: none; /* desabilita eventos do mouse (ex: cliques, hover, scroll, etc.) */
+   background-position: center; /* centraliza a imagem de fundo */
+   background-size: cover; /* cobre toda a área */
+   background-repeat: no-repeat; /* não repete a imagem */
+   /* filter: blur(3px); */ /* aplica efeito de desfoque */
+   z-index: -1; /* posiciona atrás do conteúdo */
+}
+/* Media Queries para responsividade */
+@media (max-width: 640px) { /* estilos para telas menores que 640px */
+   .opcoes {
+      grid-template-columns: 1fr; /* muda as opções para uma coluna */
+   }
+
+   .opcoes .opcao:last-child {
+      grid-column: span 1; /* faz a última opção ocupar apenas uma coluna */
+   }
+
+   .card {
+      padding: 14px; /* reduz o espaçamento interno do card */
+   }
+
+   h1 {
+      font-size: 18px; /* reduz o tamanho da fonte do h1 */
+   }
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html> <!-- indica que é um documento HTML5 -->
+<html lang="pt-br"> <!-- define o idioma como português Brasileiro -->
+  <!-- início do cabeçalho do documento -->
+  <head>
+    <meta charset="UTF-8" /> <!-- define a codificação de caracteres como UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- configura a viewport para responsividade -->
+    <title>Quiz sobre a marca Porsche</title> <!-- título da página -->
+    <link rel="stylesheet" href="./css/style.css"> <!-- link para importar o arquivo CSS -->
+  </head>
+  <!-- fim do cabeçalho do documento -->
+
+  <!-- início do corpo do documento -->
+  <body>
+    <div id="background" style="background-image: url(./imagens/default.jpg);"></div> <!-- div para o fundo com efeito visual -->
+    <!-- início da div principal que contém o conteúdo da página -->
+    <div class="content"> 
+      <div class="card"> <!-- card principal do quiz -->
+
+        <!-- cabeçalho do quiz -->
+        <header>
+          <div style="width: 100%">
+            <h1 id="title">Desenvolvimento de aplicações para internet::Projeto Quiz - Porsche</h1> <!-- título do quiz -->
+            <div class="barra-progresso"><i id="progresso"></i></div> <!-- barra de progresso -->
+            <!-- container para informações de progresso -->
+            <div class="info-progresso small">
+              <span>Pergunta <strong id="qnum">0/0</strong></span> <!-- número da pergunta atual -->
+              <span>Tempo decorrido: <strong id="temporizador">-</strong></span> <!-- tempo decorrido desde o início do quiz -->
+              <span>Tempo restante: <strong id="cronometro">-</strong></span> <!-- tempo restante para responder a pergunta -->
+            </div>
+          </div>
+        </header>
+        <!-- fim do cabeçalho do quiz -->
+
+        <!-- corpo principal do quiz -->
+        <main>
+          <div class="pergunta" id="pergunta">Carregando perguntas...</div> <!-- área para exibir a pergunta -->
+          <div class="opcoes" id="opcoes" role="list"></div> <!-- área para exibir as opções de resposta -->
+
+          <!-- botões de controles do quiz -->
+          <div class="controls"> 
+            <button id="start">Iniciar</button> <!-- botão para iniciar/reiniciar o quiz -->
+            <div>
+              <button id="next" disabled>Próxima</button> <!-- botão para ir para a próxima pergunta -->
+            </div>
+          </div>
+
+          <section class="resultado" id="resultado"></section>
+        </main>
+        <!-- fim do corpo principal do quiz -->
+
+        <!-- rodapé do quiz -->
+        <footer>
+          Quiz desenvolvido por Gilvan Marques, Juan Pablo e Bruno Pereira para fins educacionais.<br>
+          Código autorizado para uso, modificação e distribuição livre.
+        </footer>
+        <!-- fim do rodapé do quiz -->
+      </div>
+    </div>
+    <!-- fim da div principal que contém o conteúdo da página -->
+
+    <script src="./js/script.js"></script> <!-- link para importar o arquivo JavaScript -->
+  </body>
+  <!-- fim do corpo do documento -->
+</html>
